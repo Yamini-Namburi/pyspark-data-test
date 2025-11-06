@@ -1,0 +1,20 @@
+{"customer_id": "C2", "basket": [{"product_id": "P32", "price": 1739}, {"product_id": "P24", "price": 1939}, {"product_id": "P30", "price": 1420}], "date_of_purchase": "2025-10-18 03:17:53.679751"}
+{"customer_id": "C10", "basket": [{"product_id": "P30", "price": 1745}, {"product_id": "P29", "price": 1052}], "date_of_purchase": "2025-10-18 00:18:53.679751"}
+{"customer_id": "C16", "basket": [{"product_id": "P36", "price": 1847}, {"product_id": "P40", "price": 1124}, {"product_id": "P39", "price": 851}], "date_of_purchase": "2025-10-18 18:03:53.679751"}
+{"customer_id": "C24", "basket": [{"product_id": "P35", "price": 318}, {"product_id": "P35", "price": 243}, {"product_id": "P36", "price": 1386}], "date_of_purchase": "2025-10-18 09:44:53.679751"}
+{"customer_id": "C31", "basket": [{"product_id": "P22", "price": 931}, {"product_id": "P30", "price": 1413}, {"product_id": "P26", "price": 821}], "date_of_purchase": "2025-10-18 11:38:53.679751"}
+{"customer_id": "C34", "basket": [{"product_id": "P42", "price": 651}, {"product_id": "P42", "price": 339}, {"product_id": "P49", "price": 27}], "date_of_purchase": "2025-10-18 16:14:53.679751"}
+{"customer_id": "C39", "basket": [{"product_id": "P10", "price": 543}, {"product_id": "P06", "price": 599}], "date_of_purchase": "2025-10-18 00:31:53.679751"}
+{"customer_id": "C43", "basket": [{"product_id": "P46", "price": 1219}, {"product_id": "P46", "price": 1432}, {"product_id": "P46", "price": 58}], "date_of_purchase": "2025-10-18 17:38:53.679751"}
+{"customer_id": "C45", "basket": [{"product_id": "P17", "price": 66}, {"product_id": "P14", "price": 1039}], "date_of_purchase": "2025-10-18 10:10:53.679751"}
+{"customer_id": "C50", "basket": [{"product_id": "P40", "price": 382}, {"product_id": "P35", "price": 569}, {"product_id": "P36", "price": 156}], "date_of_purchase": "2025-10-18 05:56:53.679751"}
+{"customer_id": "C52", "basket": [{"product_id": "P63", "price": 845}], "date_of_purchase": "2025-10-18 18:24:53.679751"}
+{"customer_id": "C65", "basket": [{"product_id": "P27", "price": 1669}, {"product_id": "P29", "price": 179}, {"product_id": "P32", "price": 1455}], "date_of_purchase": "2025-10-18 02:02:53.679751"}
+{"customer_id": "C69", "basket": [{"product_id": "P36", "price": 43}, {"product_id": "P39", "price": 1251}, {"product_id": "P38", "price": 796}], "date_of_purchase": "2025-10-18 05:38:53.679751"}
+{"customer_id": "C71", "basket": [{"product_id": "P35", "price": 298}], "date_of_purchase": "2025-10-18 19:04:53.679751"}
+{"customer_id": "C88", "basket": [{"product_id": "P06", "price": 1207}, {"product_id": "P01", "price": 1727}, {"product_id": "P08", "price": 622}], "date_of_purchase": "2025-10-18 14:58:53.679751"}
+{"customer_id": "C90", "basket": [{"product_id": "P36", "price": 1084}, {"product_id": "P35", "price": 1196}, {"product_id": "P37", "price": 813}], "date_of_purchase": "2025-10-18 01:49:53.679751"}
+{"customer_id": "C92", "basket": [{"product_id": "P62", "price": 877}], "date_of_purchase": "2025-10-18 06:49:53.679751"}
+{"customer_id": "C104", "basket": [{"product_id": "P58", "price": 1151}, {"product_id": "P46", "price": 693}], "date_of_purchase": "2025-10-18 09:28:53.679751"}
+{"customer_id": "C128", "basket": [{"product_id": "P30", "price": 1128}, {"product_id": "P28", "price": 267}, {"product_id": "P30", "price": 829}], "date_of_purchase": "2025-10-18 11:16:53.679751"}
+{"customer_id": "C137", "basket": [{"product_id": "P37", "price": 1941}, {"product_id": "P40", "price": 41}], "date_of_purchase": "2025-10-18 09:42:53.679751"}
